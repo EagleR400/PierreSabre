@@ -1,9 +1,9 @@
 package personnages;
 
 public class Humain {
-	private String nom;
-	private String boissonFavorite;
-	private int quantiteArgent;
+	protected String nom;
+	protected String boissonFavorite;
+	protected int quantiteArgent;
 	
 	public Humain(String nom, String boissonFavorite, int quantiteArgent) {
 		this.nom = nom;
@@ -19,7 +19,7 @@ public class Humain {
 		return quantiteArgent;
 	}
 	
-	private void parler(String texte) {
+	protected void parler(String texte) {
 		System.out.println("("+getNom()+") - "+texte);
 	}
 	
