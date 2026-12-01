@@ -7,7 +7,7 @@ import personnages.Yakuza;
 
 public class HistoireTP4 {
 	
-	public static void main(String[] args) {
+	public static void main() {
 		Humain prof = new Humain("Prof", "kombucha", 54);
 		prof.direBonjour();
 		prof.acheter("une boisson", 12);
@@ -21,12 +21,16 @@ public class HistoireTP4 {
 		marco.recevoir(15);
 		marco.boire();
 		
-		Yakuza yakuLeNoir = new Yakuza("Yaku Le Noir", "whisky", 30, null);
+		Yakuza yakuLeNoir = new Yakuza("Yaku Le Noir", "whisky", 30, "Warsong");
 		yakuLeNoir.direBonjour();
 		yakuLeNoir.extorquer(marco);
 		
 		Ronin roro = new Ronin("Roro", "shochu", 60);
 		roro.direBonjour();
 		roro.donner(marco);
-	}
+		
+		roro.provoquer(yakuLeNoir);
+		
+		
+		}
 }
